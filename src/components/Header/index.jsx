@@ -7,7 +7,7 @@ export const Header = () => {
 
             <div className="w-full">
 
-                <ul className="flex gap-8s justify-end">
+                <ul className="flex justify-around w-full">
                     <li><Link className="text-lg hover:underline " to='/'>Inicio</Link></li>
                     <li><Link className="text-lg hover:underline " to='/'>Recomendação</Link></li>
                     <li><Link className="text-lg hover:underline " to='/sobre'>Sobre</Link></li>
